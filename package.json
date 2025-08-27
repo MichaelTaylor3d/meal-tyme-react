@@ -13,12 +13,12 @@
     "material-ui": "^0.20.2",
     "mobx": "3.3.1",
     "mobx-react": "4.3.4",
-    "node-sass": "^4.11.0",
+    "node-sass": "^9.0.0",
     "prop-types": "^15.7.2",
     "react": "^16.8.4",
     "react-dom": "^16.8.4",
     "react-router-dom": "^4.4.0",
-    "react-scripts": "2.1.8",
+    "react-scripts": "5.0.1",
     "superagent": "^4.1.0"
   },
   "scripts": {
